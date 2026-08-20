@@ -1,0 +1,3 @@
+Hello DevOps guys,
+
+This is a sample file to store the user manual
